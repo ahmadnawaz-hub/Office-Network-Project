@@ -32,3 +32,12 @@ graph TD
     SW1 --- V50["VLAN 50 Servers<br>192.168.20.240/28"]
     SW1 --- V99["VLAN 99 Management<br>192.168.21.0/28"]
 ```
+	Software	Support
+Devices + gateway	101	51
+Next smaller option	6 host bits = 62, too few	5 host bits = 30, too few
+Host bits chosen	7 = 126 usable	6 = 62 usable
+Prefix and mask	/25, 255.255.255.128	/26, 255.255.255.192
+Block size	128	64
+Network to broadcast	192.168.20.0 to .127	192.168.20.128 to .191
+Gateway and last host	.1 and .126	.129 and .190
+Why it starts there	Largest, so it goes first	Next free address after Software
