@@ -22,7 +22,7 @@ Usable counts include the gateway.
 
 One router connects to one switch over an 802.1Q trunk and routes between the VLANs (router on a stick). Each department box stands for its devices; larger departments need extra access switches.
 
-```mermaid
+mermaid
 graph TD
     R1[Router R1] ---|802.1Q trunk| SW1[Switch SW1]
     SW1 --- V10["VLAN 10 Software<br>192.168.20.0/25"]
@@ -31,8 +31,8 @@ graph TD
     SW1 --- V40["VLAN 40 HR and Accounts<br>192.168.20.224/28"]
     SW1 --- V50["VLAN 50 Servers<br>192.168.20.240/28"]
     SW1 --- V99["VLAN 99 Management<br>192.168.21.0/28"]
-```   ## Working
 
+ Working
 This table shows the subnet working for two departments, Software and Support.
 Devices + gateway	Software 	    Support
 Next smaller option	6 host bits = 62, too few	5 host bits = 30, too few
