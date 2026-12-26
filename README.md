@@ -31,7 +31,9 @@ graph TD
     SW1 --- V40["VLAN 40 HR and Accounts<br>192.168.20.224/28"]
     SW1 --- V50["VLAN 50 Servers<br>192.168.20.240/28"]
     SW1 --- V99["VLAN 99 Management<br>192.168.21.0/28"]
-```
+```   ## Working
+
+This table shows the subnet working for two departments, Software and Support.
 Devices + gateway	101	51
 Next smaller option	6 host bits = 62, too few	5 host bits = 30, too few
 Host bits chosen	7 = 126 usable	6 = 62 usable
