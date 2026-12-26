@@ -34,7 +34,7 @@ graph TD
 ```   ## Working
 
 This table shows the subnet working for two departments, Software and Support.
-Devices + gateway	101	51
+Devices + gateway	Software 	    Support
 Next smaller option	6 host bits = 62, too few	5 host bits = 30, too few
 Host bits chosen	7 = 126 usable	6 = 62 usable
 Prefix and mask	/25, 255.255.255.128	/26, 255.255.255.192
